@@ -87,10 +87,6 @@ button:hover{
     border:1px solid #e5e7eb;
     transition:.2s;
 }
-.card:hover{
-    transform:translateY(-3px);
-    box-shadow:0 8px 18px rgba(0,0,0,.08);
-}
 .card h3{
     font-size:16px;
     color:#6b7280;
@@ -100,14 +96,6 @@ button:hover{
     font-size:22px;
     font-weight:bold;
     color:#111827;
-}
-#loading{
-    display:none;
-    justify-content:center;
-    align-items:center;
-    padding:15px;
-    color:#2563eb;
-    font-weight:bold;
 }
 .grafico{
     margin-top:25px;
@@ -120,22 +108,4 @@ button:hover{
     border-radius:15px;
     padding:15px;
     border:1px solid #e5e7eb;
-}
-#grafico{
-    width:100% !important;
-    height:100% !important;
-}
-@media (max-width:768px){
-    .container{
-        padding:20px;
-    }
-    .estatisticas{
-        grid-template-columns:1fr;
-    }
-    #resultadoDisplay{
-        font-size:32px;
-    }
-    .container-grafico{
-        height:280px;
-    }
 }
