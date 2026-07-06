@@ -2,11 +2,11 @@ export const ui={
     valor:document.querySelector("#valorInput"),
     origem:document.querySelector("#moedaOrigem"),
     destino:document.querySelector("#moedaDestino"),
-    resultado:document.querySelector("#resultadoDisplay"),
+    resultado:document.querySelector("#mostraResul"),
     loading:document.querySelector("#loading"),
     maximo:document.querySelector("#maxVal"),
     minimo:document.querySelector("#minVal"),
-    tendencia:document.querySelector("#trendLabel"),
+    tendencia:document.querySelector("#tend"),
     canvas:document.querySelector("#grafico")
 };
 export function mostrarLoading(){
